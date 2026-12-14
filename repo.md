@@ -15,7 +15,8 @@
   * **Назначение:** Исходные файлы деревьев устройств (`.dts` / `.dtsi`), компилируемые и объединяемые (`merge_dtbs.py`) в `dtb.img` и `dtbo.img`.
 
 ### 2. Референсы для реверс-инжиниринга и восстановления кода
-* **`Xiaomi-pad-6-pro-liuqin/Xiaomi_Kernel_OpenSource`** (основная рабочая ветка: `liuqin-t-oss`)
+* **`Xiaomi-pad-6-pro-liuqin/Xiaomi_Kernel_OpenSource`** (основная рабочая ветка: `liuqin-t-oss`) *
+* и вот репозиторий дополнительный Xiaomi-pad-6-pro-liuqin/kernel_devicetree (основная рабочая ветка: `liuqin-t-oss`)
   * **Назначение:** Официальный монолитный дамп исходников ядра от Xiaomi для Pad 6 Pro (Android 13). Используется для поиска дельта-изменений Xiaomi и портирования отсутствующих в LineageOS драйверов (зарядка, термалы, стилус, дисплей, тачскрин).
 * **`Xiaomi-pad-6-pro-liuqin/android_device_xiaomi_liuqin-kernel`**
   * **Назначение:** Дамп готовых скомпилированных бинарников из стоковой прошивки (HyperOS). Содержит стоковый `Image`, набор проприетарных `.ko` модулей, `dtb`/`dtbo`, а также `System.map` и `Module.symvers` для дизассемблирования в Ghidra/IDA и сверки экспортируемых символов ядра.
